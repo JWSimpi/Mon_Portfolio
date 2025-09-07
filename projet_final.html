@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio de Ir Jeancy Wenger</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Ir Jeancy Wenger</div>
+        <nav class="navbar">
+            <a href="#accueil">Accueil</a>
+            <a href="#a-propos">À propos</a>
+            <a href="#competences">Compétences</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="accueil" class="hero-section">
+        <div class="hero-content">
+            <h1>Je suis Ir Jeancy Wenger Simpi, Développeur en devenir passionné par le web et la tech !</h1>
+            <button class="btn">Voir mes projets</button>
+        </div>
+        <div class="hero-image">
+            <img src="Ir_Simpi.jpg" alt="ma photo de profile">
+        </div>
+    </section>
+
+    <section id="a-propos" class="about-section">
+        <div class="about-content">
+            <h2>À propos</h2>
+            <p>Je m'appelle Ir Wenger, passionné par la création de sites web modernes et interactifs. Je suis actuellement étudiant en développement web, et je cherche à améliorer mes compétences en JavaScript, HTML et CSS.</p>
+            <p>J'adore transformer mes idées en projets concrets et expérimenter avec les nouvelles technologies.</p>
+            <button class="btn-download">Télécharger mon CV</button>
+        </div>
+        <div class="about-image">
+            <img src="Jeancy_Wenger.jpg" alt="Photo de profil">
+        </div>
+    </section>
+
+    <section id="competences" class="skills-section">
+        <h2>Mes Compétences</h2>
+        <div class="skills-container">
+            <div class="soft-skills">
+                <h3>Soft Skills</h3>
+                <div class="skill-item">
+                    <span>Gestion de projet</span>
+                    <div class="progress-bar-container"><div class="progress-bar" style="width: 80%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span>Personnal Branding</span>
+                    <div class="progress-bar-container"><div class="progress-bar" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span>Gestion de la Communication</span>
+                    <div class="progress-bar-container"><div class="progress-bar" style="width: 85%;"></div></div>
+                </div>
+            </div>
+            <div class="hard-skills">
+                <h3>Hard Skills</h3>
+                <div class="skill-item">
+                    <span>HTML</span>
+                    <div class="progress-bar-container"><div class="progress-bar" style="width: 95%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span>CSS</span>
+                    <div class="progress-bar-container"><div class="progress-bar" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span>JavaScript</span>
+                    <div class="progress-bar-container"><div class="progress-bar" style="width: 75%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span>VS Code</span>
+                    <div class="progress-bar-container"><div class="progress-bar" style="width: 80%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projets" class="projects-section">
+    <h2>Mes Projets</h2>
+    <div class="projects-container">
+        <div class="project-card">
+            <h3>Calculateur de prêt hypothécaire</h3>
+            <p>Un outil interactif pour calculer les paiements mensuels d'un prêt.</p>
+            <div class="project-tags">#javascript #formulaire #math</div>
+            <a href="calculateur.html" class="btn-voir">Voir</a>
+        </div>
+        <div class="project-card">
+            <h3>Manipulation de nombres</h3>
+            <p>Une page pour explorer la racine carrée, l'arrondi et les nombres aléatoires.</p>
+            <div class="project-tags">#javascript #math #html</div>
+            <a href="manipulation-nombres.html" class="btn-voir">Voir</a>
+        </div>
+        <div class="project-card">
+            <h3>Jeu de devinette</h3>
+            <p>Un mini-jeu où l'utilisateur doit deviner un nombre secret.</p>
+            <div class="project-tags">#javascript #dom #jeu</div>
+            <a href="jeu-devinette.html" class="btn-voir">Voir</a>
+        </div>
+    </div>
+</section>
+
+    <section id="contact" class="contact-section">
+        <div class="contact-title-container">
+            <h2>Vous avez un projet en tête ?</h2>
+            <h3>N'hésitez pas à me contacter</h3>
+        </div>
+        <form class="contact-form" id="contactForm">
+            <div class="form-row">
+                <input type="text" id="prenom" placeholder="Votre prénom" required>
+                <input type="text" id="nom" placeholder="Votre nom" required>
+            </div>
+            <input type="text" id="sujet" placeholder="Votre sujet" required>
+            <textarea id="message" placeholder="Écrivez votre message ici..." required></textarea>
+            <button type="submit" class="btn-submit">Envoyer</button>
+        </form>
+    </section>
+    
+    <script src="script.js"></script>
+</body>
+</html>

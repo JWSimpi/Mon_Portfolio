@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Jeu de devinette</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Devinez le nombre !</h1>
+
+    <p>J'ai choisi un nombre entre 1 et 100. Essayez de le deviner !</p>
+    
+    <label for="guessInput">Votre supposition :</label>
+    <input type="number" id="guessInput">
+    <button onclick="checkGuess()">Soumettre</button>
+    
+    <p id="message"></p>
+    
+    <script>
+        // Génère un nombre secret au début
+        const nombreSecret = Math.floor(Math.random() * 100) + 1;
+        let tentatives = 0;
+
+        function checkGuess() {
+            const supposition = parseInt(document.getElementById('guessInput').value);
+            const messageElement = document.getElementById('message');
+            
+            // Validation de l'entrée
+            if (isNaN(supposition) || supposition < 1 || supposition > 100) {
+                messageElement.textContent = "Veuillez entrer un nombre valide entre 1 et 100.";
+                return;
+            }
+
+            tentatives++;
+
+            if (supposition === nombreSecret) {
+                messageElement.textContent = `Félicitations ! Vous avez trouvé le nombre en ${tentatives} tentatives !`;
+                messageElement.style.color = "green";
+                document.getElementById('guessInput').disabled = true;
+            } else if (supposition < nombreSecret) {
+                messageElement.textContent = "Le nombre secret est plus grand. Essayez encore.";
+                messageElement.style.color = "red";
+            } else {
+                messageElement.textContent = "Le nombre secret est plus petit. Essayez encore.";
+                messageElement.style.color = "red";
+            }
+        }
+    </script>
+</body>
+</html>
